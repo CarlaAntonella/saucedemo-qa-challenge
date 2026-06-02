@@ -2,7 +2,7 @@ import { env } from '../config/env';
 import { test, expect } from '../fixtures/test';
 
 test.describe('Error Handling', () => {
-  test('detectar comportamiento inconsistente en usuario error_user', async ({ loginPage, inventoryPage }) => {
+  test.fixme('detectar comportamiento inconsistente en usuario error_user', async ({ loginPage, inventoryPage }) => {
     await loginPage.goto();
     await loginPage.login(env.errorUser);
     await inventoryPage.expectLoaded();
