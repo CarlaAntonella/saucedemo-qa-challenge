@@ -1,0 +1,153 @@
+<testsuites id="" name="" tests="19" failures="1" skipped="0" errors="0" time="88.771947">
+<testsuite name="01-login.spec.ts" timestamp="2026-06-02T01:06:12.869Z" hostname="chromium" tests="3" failures="0" skipped="0" time="39.875" errors="0">
+<testcase name="Login › login válido" classname="01-login.spec.ts" time="13.755">
+</testcase>
+<testcase name="Login › login inválido" classname="01-login.spec.ts" time="12.839">
+</testcase>
+<testcase name="Login › validación de campos obligatorios" classname="01-login.spec.ts" time="13.281">
+</testcase>
+</testsuite>
+<testsuite name="02-inventory.spec.ts" timestamp="2026-06-02T01:06:12.869Z" hostname="chromium" tests="4" failures="0" skipped="0" time="45.139" errors="0">
+<testcase name="Inventory › listado de productos" classname="02-inventory.spec.ts" time="13.784">
+</testcase>
+<testcase name="Inventory › validación de nombres" classname="02-inventory.spec.ts" time="14.002">
+</testcase>
+<testcase name="Inventory › validación de precios" classname="02-inventory.spec.ts" time="13.743">
+</testcase>
+<testcase name="Inventory › sorting por precio de menor a mayor" classname="02-inventory.spec.ts" time="3.61">
+</testcase>
+</testsuite>
+<testsuite name="03-cart.spec.ts" timestamp="2026-06-02T01:06:12.869Z" hostname="chromium" tests="4" failures="0" skipped="0" time="20.585" errors="0">
+<testcase name="Cart › agregar productos" classname="03-cart.spec.ts" time="4.141">
+</testcase>
+<testcase name="Cart › remover productos" classname="03-cart.spec.ts" time="4.966">
+</testcase>
+<testcase name="Cart › validar contador" classname="03-cart.spec.ts" time="5.23">
+</testcase>
+<testcase name="Cart › validar persistencia del carrito" classname="03-cart.spec.ts" time="6.248">
+</testcase>
+</testsuite>
+<testsuite name="04-checkout.spec.ts" timestamp="2026-06-02T01:06:12.869Z" hostname="chromium" tests="4" failures="0" skipped="0" time="24.136" errors="0">
+<testcase name="Checkout › flujo completo" classname="04-checkout.spec.ts" time="6.132">
+</testcase>
+<testcase name="Checkout › validaciones obligatorias" classname="04-checkout.spec.ts" time="5.897">
+</testcase>
+<testcase name="Checkout › cancelación de checkout" classname="04-checkout.spec.ts" time="5.995">
+</testcase>
+<testcase name="Checkout › validación final de total mayor a cero" classname="04-checkout.spec.ts" time="6.112">
+</testcase>
+</testsuite>
+<testsuite name="05-error-handling.spec.ts" timestamp="2026-06-02T01:06:12.869Z" hostname="chromium" tests="4" failures="1" skipped="0" time="46.812" errors="0">
+<testcase name="Error Handling › detectar comportamiento inconsistente en usuario error_user" classname="05-error-handling.spec.ts" time="31.765">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\video.webm]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\error-context.md]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\trace.zip]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium] › 05-error-handling.spec.ts:5:7 › Error Handling › detectar comportamiento inconsistente en usuario error_user 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('[data-test="shopping-cart-badge"]')
+    Expected pattern: /1|2|3/
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" with timeout 8000ms
+      - waiting for locator('[data-test="shopping-cart-badge"]')
+
+
+       8 |     await inventoryPage.expectLoaded();
+       9 |     await inventoryPage.addProduct('Sauce Labs Fleece Jacket');
+    > 10 |     await expect(inventoryPage.cartBadge).toHaveText(/1|2|3/);
+         |                                           ^
+      11 |   });
+      12 |
+      13 |   test('implementar waits adecuados para carga de inventario', async ({ loginPage, inventoryPage }) => {
+        at C:\Users\carla-antonella.garc\Downloads\saucedemo-qa-challenge\tests\05-error-handling.spec.ts:10:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('[data-test="shopping-cart-badge"]')
+    Expected pattern: /1|2|3/
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" with timeout 8000ms
+      - waiting for locator('[data-test="shopping-cart-badge"]')
+
+
+       8 |     await inventoryPage.expectLoaded();
+       9 |     await inventoryPage.addProduct('Sauce Labs Fleece Jacket');
+    > 10 |     await expect(inventoryPage.cartBadge).toHaveText(/1|2|3/);
+         |                                           ^
+      11 |   });
+      12 |
+      13 |   test('implementar waits adecuados para carga de inventario', async ({ loginPage, inventoryPage }) => {
+        at C:\Users\carla-antonella.garc\Downloads\saucedemo-qa-challenge\tests\05-error-handling.spec.ts:10:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\05-error-handling-Error-Ha-585f3-tente-en-usuario-error-user-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Error Handling › implementar waits adecuados para carga de inventario" classname="05-error-handling.spec.ts" time="5.476">
+</testcase>
+<testcase name="Error Handling › manejar errores intermitentes sin waits fijos" classname="05-error-handling.spec.ts" time="4.835">
+</testcase>
+<testcase name="Error Handling › reducir flaky behavior validando estado antes de continuar" classname="05-error-handling.spec.ts" time="4.736">
+</testcase>
+</testsuite>
+</testsuites>
